@@ -1,4 +1,4 @@
-#adapt-contrib-accordion
+#Accordion
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/accordion01.gif" alt="Accordion in action" align="right"> **Accordion** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
