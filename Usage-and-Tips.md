@@ -1,9 +1,9 @@
 ##Usage  
 **Accordion** is great for revealing information which is related to:  
 
-+ The **Accordion** works really well for displaying lists that learners can explore. Your heading works as the list item, and when it’s selected, learners find out more detail.
-+ You can display ordered processes, providing more information about each stage for interested learners.
-+ **Accordions** work well as learning introductions or summaries&mdash;use the headings to introduce a topic, then give more detail on selection.  
++ Displaying lists that learners can explore. Your heading works as the list item, and when it’s selected, learners find out more detail.
++ Showing ordered processes, providing more information about each stage for interested learners.
++ *Providing learning introductions or summaries&mdash;use the headings to introduce a topic, then give more detail on selection.  
 
 ###Layouts
 Single or spanned (full width).
@@ -19,7 +19,7 @@ Here are some techniques for getting the most from **Accordion**:
 + As similar approach can be employed for describing steps within a process. Each **Accordion** heading provides the overview of the entire process, upon selection of a stage heading a more detailed overview can be read. This approach lends itself more towards:
   + simple processes which aren’t reliant on accompanying visuals to comprehend
   + are matched with another component which is providing the accompanying visual explanation
-  + are summarisations of a more detailed exploration which has already been presented (see point above)
+  + are summaries of a more detailed exploration which has already been presented (see point above)
 + The manner in which the **Accordion** expands to reveal display text can have a significant effect on the look of a page. **Accordions** which either contain lots of headings and/large amounts of display text will mean that:
   + Your block heights will be need to change to accommodate the **Accordion** and this may have an impact if your using Block and Article background graphics which will be definition be of a fixed height.
   + If you’re using a single width Accordion the component that shares the block will potentially have a lot of wasted space below it.  
