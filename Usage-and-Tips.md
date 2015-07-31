@@ -1,9 +1,9 @@
 ##Usage  
 **Accordion** is great for revealing information which is related to:  
 
-+ Displaying lists that learners can explore. Your heading works as the list item, and when it’s selected, learners find out more detail.
-+ Showing ordered processes, providing more information about each stage for interested learners.
-+ *Providing learning introductions or summaries&mdash;use the headings to introduce a topic, then give more detail on selection.  
++ displaying lists that learners can explore. Your heading works as the list item, and when it’s selected, learners find out more detail;
++ showing ordered processes, providing more information about each stage for interested learners;
++ providing learning introductions or summaries&mdash;use the headings to introduce a topic, then give more detail on selection.  
 
 ###Layouts
 Single or spanned (full width).
